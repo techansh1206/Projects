@@ -1,0 +1,53 @@
+PC HARDWARE PASSPORT
+BEFORE INVENTORY
+
+1. RAM MODULE INVENTORY
+
+COMMAND:
+Get-CimInstance Win32_PhysicalMemory |
+Select-Object Manufacturer, PartNumber, Capacity, Speed, ConfiguredClockSpeed, DeviceLocator
+
+OUTPUT:
+Manufacturer         : 802C0000802C
+PartNumber           : 8ATF1G64HZ-2G6E1
+Capacity             : 8589934592
+Speed                : 2667
+ConfiguredClockSpeed : 2400
+DeviceLocator        : DIMM A
+
+
+2. STORAGE DRIVE INVENTORY
+
+COMMAND:
+Get-PhysicalDisk |
+Select-Object FriendlyName, MediaType, Size, HealthStatus, OperationalStatus
+
+OUTPUT:
+FriendlyName      : Micron MTFDHBA256TDV
+MediaType         : SSD
+Size              : 256060514304
+HealthStatus      : Healthy
+OperationalStatus : OK
+
+3. CPU INVENTORY
+
+COMMAND:
+Get-CimInstance Win32_Processor |
+Select-Object Name
+
+OUTPUT:
+Name
+----
+Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz
+
+
+4. GPU INVENTORY
+
+COMMAND:
+Get-CimInstance Win32_VideoController |
+Select-Object Name
+
+OUTPUT:
+Name
+----
+Intel(R) UHD Graphics 620

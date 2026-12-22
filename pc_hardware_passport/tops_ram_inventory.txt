@@ -1,0 +1,12 @@
+TOPS LAB PC (ACER RJ04) - RAM REPORT
+====================================
+Module 1 Capacity : 8 GB
+Module 2 Capacity : 4 GB
+Total RAM         : 12 GB
+Module 1 Speed    : 1333 MHz
+Module 2 Speed    : 1333 MHz
+Configured Speed  : 1333 MHz
+DDR Generation    : Not confirmed
+Number of Modules: 2
+
+Note: Data captured before system shutdown.

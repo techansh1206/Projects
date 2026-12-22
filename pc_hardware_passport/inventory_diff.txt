@@ -1,0 +1,6 @@
+Parameter	     Your Dell	       TOPS Acer RJ04
+Total RAM	     8 GB	       12 GB
+Modules	             1 detected	       2 (8 GB + 4 GB)
+RAM generation	     DDR4 confirmed    Unknown
+Reported speed	     2667 MHz	       1333 MHz
+Configured speed     2400 MH           1333 MHz
