@@ -1,0 +1,24 @@
+﻿WINDOWS CYBER CAFE SETTINGS PROOF
+=================================
+
+BEFORE SETTINGS
+Original Culture: en-IN
+Original AC Screen Off: 180 seconds
+Original AC Sleep: 180 seconds
+
+APPLYING BASELINE
+Command: Set-Culture en-IN
+Command: powercfg /setacvalueindex SCHEME_CURRENT SUB_VIDEO VIDEOIDLE 600
+Command: powercfg /setacvalueindex SCHEME_CURRENT SUB_SLEEP STANDBYIDLE 1800
+Command: powercfg /setactive SCHEME_CURRENT
+
+AFTER SETTINGS
+Culture: en-IN
+AC Screen Off: 600 seconds
+AC Sleep: 1800 seconds
+
+RESTORED ORIGINAL SETTINGS
+Culture restored: en-IN
+AC Screen Off restored: 180 seconds
+AC Sleep restored: 180 seconds
+Command: powercfg /setactive SCHEME_CURRENT

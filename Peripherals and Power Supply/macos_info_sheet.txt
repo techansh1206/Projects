@@ -1,0 +1,31 @@
+macOS INFORMATION SHEET
+Practical: Kalpana Cyber Cafe
+
+Source: Apple's free macOS User Guide
+Testing status: documented, not tested
+
+--- SOFTWARE INFORMATION ---
+
+macOS Product Name: documented, not tested
+macOS Version: documented, not tested
+Build Version: documented, not tested
+
+--- HARDWARE INFORMATION ---
+
+Model Name: documented, not tested
+Model Identifier: documented, not tested
+Chip: documented, not tested
+Total Number of Cores: documented, not tested
+Memory (RAM): documented, not tested
+Serial Number: REDACTED
+
+--- USER INFORMATION ---
+
+Username: REDACTED
+
+--- COMMANDS REFERENCED ---
+
+sw_vers — documented, not tested
+system_profiler SPSoftwareDataType SPHardwareDataType — documented, not tested
+
+Note: This information sheet is based on Apple's documentation. No Mac hardware was tested.

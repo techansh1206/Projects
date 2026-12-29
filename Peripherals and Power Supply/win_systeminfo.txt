@@ -1,0 +1,83 @@
+﻿
+Host Name:                     LABPC
+OS Name:                       Microsoft Windows 11 Pro
+OS Version:                    10.0.26300 N/A Build 26300
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              student
+Registered Organization:       
+Product ID:                    00330-52837-03721-AAOEM
+Original Install Date:         21-12-2026, 7.04.42 AM
+System Boot Time:              29-12-2026, 10.18.14 AM
+System Manufacturer:           Dell Inc.
+System Model:                  Latitude 5500
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: Intel64 Family 6 Model 142 Stepping 12 GenuineIntel ~1596 Mhz
+BIOS Version:                  Dell Inc. 1.41.1, 28-08-2025
+Windows Directory:             C:\WINDOWS
+System Directory:              C:\WINDOWS\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  00004009
+Time Zone:                     (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi
+Total Physical Memory:         8,006 MB
+Available Physical Memory:     990 MB
+Virtual Memory: Max Size:      14,150 MB
+Virtual Memory: Available:     4,422 MB
+Virtual Memory: In Use:        9,728 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\LABPC
+Hotfix(s):                     4 Hotfix(s) Installed.
+                               [01]: KB5137299
+                               [02]: KB5121794
+                               [03]: KB5143899
+                               [04]: KB5135565
+Network Card(s):               5 NIC(s) Installed.
+                               [01]: VMware Virtual Ethernet Adapter for VMnet1
+                                     Connection Name: VMware Network Adapter VMnet1
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.36.254
+                                     IP address(es)
+                                     [01]: 192.168.36.1
+                                     [02]: fe80::f6bd:91c5:746f:4841
+                               [02]: VMware Virtual Ethernet Adapter for VMnet8
+                                     Connection Name: VMware Network Adapter VMnet8
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.177.254
+                                     IP address(es)
+                                     [01]: 192.168.177.1
+                                     [02]: fe80::7c96:e1f:e23d:8521
+                               [03]: Intel(R) Ethernet Connection (6) I219-LM
+                                     Connection Name: Ethernet
+                                     Status:          Media disconnected
+                               [04]: Intel(R) Wireless-AC 9560 160MHz
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.1.254
+                                     IP address(es)
+                                     [01]: 192.168.1.86
+                                     [02]: fe80::a061:9573:b81d:efbc
+                               [05]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
