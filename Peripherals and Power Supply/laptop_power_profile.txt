@@ -1,0 +1,30 @@
+DR. PATEL'S DENTAL CLINIC
+Satellite, Ahmedabad
+
+LAPTOP POWER PROFILE
+File: laptop_power_profile.txt
+Laptop: Dell Latitude 5500
+
+1. CHARGER / AC ADAPTER DETAILS
+Adapter model: LAPPY POWER LPDL06500
+Input range: 100-240V ~ 1.5A, 50-60Hz
+Output voltage: 19.5 V
+Output current: 3.34 A
+Output power: 19.5 V x 3.34 A = 65.13 W
+
+2. BATTERY DETAILS
+Design capacity: 68,005 mWh
+Full charge capacity: 39,771 mWh
+
+3. BATTERY WEAR CALCULATION
+Wear percentage = (Design capacity - Full charge capacity) / Design capacity x 100
+
+= (68,005 - 39,771) / 68,005 x 100
+= 28,234 / 68,005 x 100
+= 41.52%
+
+Battery wear: 41.52%
+Remaining battery health: 58.48%
+
+Source: Windows battery report generated using:
+powercfg /batteryreport /output battery_report.html

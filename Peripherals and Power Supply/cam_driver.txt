@@ -1,0 +1,3 @@
+FriendlyName : Integrated Webcam
+Status       : OK
+InstanceId   : USB\VID_0BDA&PID_565C&MI_00\6&A611CCA&0&0000

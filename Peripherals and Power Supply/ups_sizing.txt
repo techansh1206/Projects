@@ -1,0 +1,43 @@
+DR. PATEL'S DENTAL CLINIC  
+Satellite, Ahmedabad
+
+UPS SIZING REPORT
+
+1. EQUIPMENT POWER DETAILS
+
+  Equipment                    Power
+
+ Dell Laptop Charger          65.13 W 
+ Monitor (Assumed)            30 W 
+ Wi-Fi Router (Assumed)       12 W 
+ **Total Power**             107.13 W
+
+2. UPS CAPACITY CALCULATION
+
+Total Power = 65.13 + 30 + 12
+
+Total Power = 107.13 W
+
+Power Factor = 0.6
+
+Required VA = Total Watts / 0.6
+
+Required VA = 107.13 / 0.6
+
+Required VA = 178.55 VA
+
+3. ADDING 25% HEADROOM
+
+UPS Capacity = 178.55 x 1.25
+
+UPS Capacity = 223.19 VA
+
+4. FINAL UPS SELECTION
+
+Available UPS sizes:
+- 600 VA
+- 850 VA
+- 1000 VA
+- 1500 VA
+
+Selected UPS Size = 600 VA

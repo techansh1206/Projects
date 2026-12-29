@@ -1,0 +1,7 @@
+device_name,interface,type
+
+HID Keyboard Device,USB-A,input
+HID Compliant Mouse,USB-A,input
+Intefrated Moniters,Internal,input
+Integrated Webcam,Internal,output
+Intel(R) Display Audio,Internal,imaging
