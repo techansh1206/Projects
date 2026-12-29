@@ -1,0 +1,46 @@
+CAMERA TROUBLESHOOTING LOG
+1. BEFORE DISABLING CAMERA
+
+Command:
+Get-PnpDevice -Class Camera | Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Output:
+
+Status  FriendlyName       InstanceId
+------  ------------       ----------
+OK      Integrated Webcam  USB\VID_0BDA&PID_565C&MI_00\6&A611CCA&0&0000
+
+
+2. DURING CAMERA DISABLED
+
+Command:
+Get-PnpDevice -Class Camera | Format-Table Status, FriendlyName, InstanceId
+
+Output:
+
+Status  FriendlyName       InstanceId
+------  ------------       ----------
+Error   Integrated Webcam  USB\VID_0BDA&PID_565C&MI_00\6&A611CCA&0&0000
+
+
+3. AFTER CAMERA ENABLED
+
+Command:
+Get-PnpDevice -Class Camera | Format-Table Status, FriendlyName, InstanceId
+
+Output:
+
+Status  FriendlyName       InstanceId
+------  ------------       ----------
+OK      Integrated Webcam  USB\VID_0BDA&PID_565C&MI_00\6&A611CCA&0&0000
+
+
+4. RESULT
+
+First, the webcam was working normally.
+Then I disabled the Integrated Webcam from Device Manager.
+The device status changed from OK to Error.
+After that, I enabled the webcam again.
+The status changed back to OK.
+
+The webcam was enabled successfully.

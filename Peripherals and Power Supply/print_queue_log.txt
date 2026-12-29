@@ -1,0 +1,48 @@
+PRINT QUEUE MANAGEMENT PRACTICAL
+
+Folder: spooler_practical
+Date: 29-12-2026
+System: Windows 11
+Printer: Microsoft Print to PDF
+
+1. Printer Queue Paused
+
+Opened Microsoft Print to PDF from Windows Printers & Scanners.
+Opened the printer queue and selected Printer > Pause Printing.
+
+2. Print Jobs Created
+
+Created the following three text files using Notepad:
+
+- fee_receipt_002.txt
+- fee_receipt_003.txt
+- fee_receipt_004.txt
+
+Each file contained sample college fee receipt information.
+
+3. Queue Verification
+
+Command used:
+
+Get-PrintJob -PrinterName "Microsoft Print to PDF"
+
+Three print jobs were submitted while printing was paused.
+
+4. Removing Print Jobs
+
+Removed the pending print jobs using PowerShell:
+
+Get-PrintJob -PrinterName "Microsoft Print to PDF" | Remove-PrintJob
+
+5. Final Queue Verification
+
+Command used:
+
+Get-PrintJob -PrinterName "Microsoft Print to PDF"
+
+Result: No pending print jobs were found in the queue.
+
+6. Printer Resumed
+
+Opened the printer queue and selected Printer > Pause Printing to resume printing.
+
